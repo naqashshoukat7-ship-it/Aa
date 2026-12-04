@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Aim Guide</string>
+    <string name="app_subtitle">Live table ball detector &amp; multi-ball shot trajectory overlay for 8 Ball Pool</string>
+
+    <string name="overlay_granted">Overlay permission granted</string>
+    <string name="overlay_missing">Overlay permission required</string>
+
+    <string name="btn_allow_overlay">ALLOW \'DISPLAY OVER OTHER APPS\'</string>
+    <string name="btn_start_overlay">START OVERLAY</string>
+    <string name="btn_stop_overlay">STOP OVERLAY</string>
+    <string name="btn_start_autodetect">START AUTO-DETECT</string>
+    <string name="btn_stop_autodetect">STOP AUTO-DETECT</string>
+    <string name="btn_retry_capture">DOBARA TRY KARO</string>
+    <string name="btn_battery_opt">BATTERY OPTIMIZATION BAND KARO</string>
+    <string name="btn_miui_autostart">MIUI AUTOSTART KHOLO</string>
+
+    <string name="miui_checklist_note">Xiaomi / MIUI: Autostart ON aur Battery saver \"No restrictions\" rakhein, warna MIUI recording band kar deta hai.</string>
+    <string name="legend_panel">Har ball ka apna rang + number. Dot = wahan rukegi.</string>
+
+    <string name="err_service_restarted">Service dobara start hua lekin capture band hai — app kholo aur dobara try karo.</string>
+    <string name="err_projection_failed">Projection nahi bana</string>
+    <string name="err_capture_stalled_frames">Screen frames aana band ho gaye — dobara capture start karein.</string>
+    <string name="err_capture_no_frames">Koi frame nahi aaya — screen cast permission ya MIUI restrictions check karein.</string>
+    <string name="err_capture_starting_timeout">Capture start nahi ho saka — dobara try karein.</string>
+
+    <string name="notif_overlay_title">Aim Guide Overlay Active</string>
+    <string name="notif_overlay_text">Floating shot guidelines are running.</string>
+    <string name="notif_capture_title">Aim Guide Auto-Detect</string>
+    <string name="notif_capture_text">Analyzing table frames locally for ball positions.</string>
+</resources>

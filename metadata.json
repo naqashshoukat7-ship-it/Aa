@@ -1,0 +1,6 @@
+{
+  "name": "Aim Guide",
+  "description": "Pool shot trajectory overlay and live table ball detector for 8 Ball Pool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
